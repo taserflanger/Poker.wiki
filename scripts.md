@@ -1,4 +1,4 @@
-[retour](Main)
+[retour](Home)
 
 Les scripts suivants se lancent avec -m:
 
