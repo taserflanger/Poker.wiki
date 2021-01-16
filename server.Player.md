@@ -1,3 +1,4 @@
+[retour](server)
 # server.Player
 
 Classe de base pour tout type de joueur. Un joueur s’interface avec une table à travers
